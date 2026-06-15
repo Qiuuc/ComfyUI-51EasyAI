@@ -1,4 +1,4 @@
-# ComfyUI-Noctyra
+# ComfyUI-51EasyAI
 # Copyright (C) 2026 Qiuuc
 #
 # This program is free software: you can redistribute it and/or modify
@@ -25,7 +25,7 @@ import requests
 import torch
 from PIL import Image
 
-logger = logging.getLogger("noctyra")
+logger = logging.getLogger("51easyai")
 
 
 # ---------- 内部工具 ----------
@@ -157,7 +157,7 @@ class EasyAIAspectRatioSelector:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("aspect_ratio",)
     FUNCTION = "get_aspect_ratio"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = False
 
     def get_aspect_ratio(self, aspect_ratio):
@@ -183,7 +183,7 @@ class EasyAIResolutionSelector:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("resolution",)
     FUNCTION = "get_resolution"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = False
 
     def get_resolution(self, resolution):
@@ -210,7 +210,7 @@ class EasyAIModelSelector:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("model",)
     FUNCTION = "get_model"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = False
 
     def get_model(self, model):
@@ -240,7 +240,7 @@ class AIConfig:
     RETURN_TYPES = ("CONFIG",)
     RETURN_NAMES = ("config",)
     FUNCTION = "create_config"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = False
 
     def create_config(self, base_url, token, timeout=120):
@@ -276,7 +276,7 @@ class AIImageGenerator:
     RETURN_TYPES = ("IMAGE",)
     RETURN_NAMES = ("images",)
     FUNCTION = "generate_image"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = True
 
     def generate_image(self, config, prompt, model, size=None, aspect_ratio=None, resolution=None):
@@ -343,7 +343,7 @@ class EasyAIImageEditor:
     RETURN_TYPES = ("IMAGE", "IMAGE")
     RETURN_NAMES = ("images", "input_image")
     FUNCTION = "edit_image"
-    CATEGORY = "Noctyra/Easy AI API"
+    CATEGORY = "51EasyAI"
     OUTPUT_NODE = True
 
     def edit_image(self, config, image, prompt, model, size=None,
